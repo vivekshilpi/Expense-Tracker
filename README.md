@@ -1,0 +1,2 @@
+# Expense Tracker
+💰 Budget Wow Tracker Budget Wow Tracker is a smart and user-friendly web app designed to help you track daily expenses and manage your monthly budget effectively. It allows users to add, edit, and categorize transactions while visualizing spending through charts and summaries. With a clean UI and real-time insights, it helps you stay in control of your finances and build better saving habits.
